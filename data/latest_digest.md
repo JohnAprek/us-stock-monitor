@@ -1,22 +1,20 @@
-📈 **US Stock Monitor — Premium Digest · 2026-11-30**
+📈 **US Stock Monitor — Premium Digest · 2026-12-07**
 
-_31 strongly recommended · 98 recommended · 489 S&P 500 stocks · momentum + growth model_
+_30 strongly recommended · 106 recommended · 488 S&P 500 stocks · momentum + growth model_
 
 **Top 10:**
-1. **VLO** — score +2.82 · $337 · analyst target +23% · 1y +96%
-2. **PSX** — score +2.82 · $245 · analyst target +17% · 1y +86%
-3. **PLTR** — score +2.18 · $172 · analyst target +29% · 1y +4%
-4. **AMCR** — score +1.96 · $45 · analyst target +8% · 1y +13%
-5. **COF** — score +1.94 · $185 · analyst target +37% · 1y -14%
-6. **MPC** — score +1.92 · $369 · analyst target +21% · 1y +95%
-7. **LLY** — score +1.72 · $1,391 · analyst target +7% · 1y +27%
-8. **BXP** — score +1.67 · $64 · analyst target +15% · 1y -8%
-9. **KEY** — score +1.64 · $20 · analyst target +23% · 1y +16%
-10. **IRM** — score +1.41 · $107 · analyst target +30% · 1y +28%
+1. **MPC** — score +2.77 · $372 · analyst target +19% · 1y +98%
+2. **PSX** — score +2.60 · $251 · analyst target +14% · 1y +85%
+3. **VLO** — score +2.57 · $353 · analyst target +15% · 1y +105%
+4. **PLTR** — score +2.16 · $177 · analyst target +26% · 1y -0%
+5. **COF** — score +1.87 · $178 · analyst target +42% · 1y -21%
+6. **ABBV** — score +1.71 · $289 · analyst target +10% · 1y +30%
+7. **CRWD** — score +1.56 · $247 · analyst target +2% · 1y +92%
+8. **CVNA** — score +1.51 · $74 · analyst target +12% · 1y -8%
+9. **BLK** — score +1.40 · $1,130 · analyst target +21% · 1y +7%
+10. **CSGP** — score +1.34 · $34 · analyst target +5% · 1y -50%
 
-🆕 **New in top 10:** LLY, BXP, KEY, IRM
-🔻 **Dropped from top 10:** CRWD, CSGP, HPE, DELL
-
-📅 **Earnings within 7 days:** VEEV (3d)
+🆕 **New in top 10:** ABBV, CRWD, CVNA, BLK, CSGP
+🔻 **Dropped from top 10:** KEY, LLY, IRM, AMCR, BXP
 
 _Research tool, not investment advice. You execute trades yourself._
